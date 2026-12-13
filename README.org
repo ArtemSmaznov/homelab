@@ -1139,7 +1139,7 @@ Cron
     environment:
       # app
       PUID: ${UID}
-      PGID: ${GID}
+      PGID: ${DGID}
       TZ: ${TIME_ZONE}
     networks:
       - calibre
