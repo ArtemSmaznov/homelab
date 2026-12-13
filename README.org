@@ -1049,7 +1049,7 @@ Cron
     ports:
       - ${KAVITA_LOCAL_PORT}:5000
     volumes:
-      - ${VOLUMES_DIR}/kavita/config:/config
+      - ${VOLUMES_DIR}/kavita/config:/kavita/config
       - ${LIBRARY_DIR}:/data
     environment:
       # application
