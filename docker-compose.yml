@@ -187,6 +187,7 @@ services:
     container_name: db_immich
     <<: *service_default
     image: ghcr.io/immich-app/postgres:${IMMICH_DB_VERSION}
+    shm_size: 128mb
     volumes:
       - ${POSTGRESQL_DIR}/immich:/var/lib/postgresql/data
     environment:
