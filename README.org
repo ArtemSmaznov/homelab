@@ -317,7 +317,7 @@ services:
   db_immich:
     container_name: db_immich
     <<: *service_default
-    image: ghcr.io/immich-app/postgres:14-vectorchord0.3.0-pgvectors0.2.0
+    image: ghcr.io/immich-app/postgres:${IMMICH_DB_VERSION}
     volumes:
       - ${POSTGRESQL_DIR}/immich:/var/lib/postgresql/data
     environment:
