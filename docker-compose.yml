@@ -850,6 +850,7 @@ services:
       - ${IMMICH_LOCAL_PORT}:2283
     volumes:
       - ${MEDIA_DIR}/immich:/usr/src/app/upload
+      - ${VOLUMES_DIR}/immich/cache:/cache
       - /etc/localtime:/etc/localtime:ro
     environment:
       # proxy
@@ -1062,7 +1063,7 @@ services:
     #   file: hwaccel.ml.yml
     #   service: cpu # set to one of [armnn, cuda, openvino, openvino-wsl] for accelerated inference - use the `-wsl` version for WSL2 where applicable
     volumes:
-      - ${VOLUMES_DIR}/immich/cache:/cache
+      - ${VOLUMES_DIR}/immich/model-cache:/cache
     networks:
       - immich
 
